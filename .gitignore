@@ -2,3 +2,4 @@
 include
 env/**
 *.swp
+__pycache__
